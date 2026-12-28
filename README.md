@@ -1,66 +1,29 @@
-Build a premium, modern and fully responsive personal developer portfolio website for **Syed Noman Shariq**.
+<h1 align="center">Hi 👋, I'm Syed Noman Shariq</h1>
+<h3 align="center">A passionate Flutter App Developer from Pakistan</h3>
 
-**Personal Information**
-- Name: Syed Noman Shariq
-- Title: Flutter App Developer | Frontend Developer
-- Location: Pakistan
-- GitHub: https://github.com/NomanShariq
-- LinkedIn: https://linkedin.com/in/noman-shariq-15b490220
-- Instagram: https://instagram.com/nomanshariq._
-- Facebook: https://fb.com/syednoman.shariq
+- 🔭 I’m currently working on App **Youtube Replica Web-App**
 
-**About Me**
+- 🌱 I’m currently Coding in **React Native**
 
-I am a passionate Flutter App Developer from Pakistan, interested in building modern applications and creative digital experiences.
+- 💬 Ask me about **Python , Flutter , Frontend development**
 
-Currently working on a YouTube Replica Web-App and coding in React Native.
+- 📫 How to reach me **Nshariq562@gmail.com**
 
-**Technologies & Tools**
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/noman-shariq-15b490220" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="noman-shariq-15b490220" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/noman shariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="noman shariq" height="30" width="40" /></a>
+<a href="https://fb.com/syednoman.shariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="syednoman.shariq" height="30" width="40" /></a>
+<a href="https://instagram.com/nomanshariq._" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nomanshariq._" height="30" width="40" /></a>
+</p>
 
-Flutter, Dart, Python, React Native, Django, HTML5, CSS3, Bootstrap, MySQL, Git and Figma.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-**Website Sections**
+## GitHub Stats
 
-1. Hero section with my name, professional title, short introduction and animated text.
-2. About Me section.
-3. Skills section with attractive technology icons.
-4. Featured Projects section with beautiful project cards.
-5. Current Project section highlighting my YouTube Replica Web-App.
-6. GitHub section with my repositories, contribution activity and statistics.
-7. Social Media section.
-8. Contact section.
-
-**Project Cards**
-
-Each project card must include:
-- Project screenshot or thumbnail.
-- Project title.
-- Short description.
-- Technology tags.
-- GitHub Source Code button.
-- Live Demo button, only when a working demo exists.
-
-Use my public GitHub repositories as the source of project information. Do not invent project names, descriptions, achievements or live URLs.
-
-**Visual Design**
-
-- Premium dark-themed interface.
-- Professional developer aesthetic.
-- Beautiful gradients and subtle glassmorphism.
-- Smooth scrolling and section transitions.
-- Modern typography.
-- Attractive hover animations.
-- Responsive desktop, tablet and mobile layouts.
-- Professional loading animation centered on the screen when the website initially loads.
-
-**Technical Requirements**
-
-- Use HTML, CSS and JavaScript.
-- Make it compatible with GitHub Pages.
-- Keep index.html in the root directory.
-- Use relative asset paths.
-- No paid APIs, paid services or backend requirements.
-- Organize the code professionally.
-- Make projects easy to add or update later.
-
-The final result should look like a premium portfolio designed by a professional web development agency, not a basic template.
+<h3 align="left">GitHub Stats:</h3>
+<p align="center">
+  <img src="https://api.githubtrends.io/user/svg/NomanShariq/langs?time_range=one_year&include_private=True&loc_metric=changed&compact=True&theme=classic" alt="GitHub Language Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NomanShariq&show_icons=true&theme=algolia" alt="GitHub Stats" />
+</p>
