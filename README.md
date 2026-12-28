@@ -1,91 +1,111 @@
- <h1 align="center">Hi 👋, I'm Syed Noman Shariq</h1>
-<h3 align="center">Flutter App Developer | Frontend Developer from Pakistan 🇵🇰</h3>
+ <div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NomanShariq&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+# SYED NOMAN SHARIQ
 
-<p align="center">
-  Passionate about building modern mobile applications, responsive websites, and creative digital experiences.
-</p>
+### Flutter Developer | Frontend Developer
 
----
+Building modern mobile applications and intuitive digital experiences.
 
-### 👨‍💻 About Me
+<br/>
 
-- 🔭 Currently working on **YouTube Replica Web-App**
-- 🌱 Currently learning and coding in **React Native**
-- 💬 Ask me about **Python, Flutter, and Frontend Development**
-- 🚀 Interested in Mobile App Development and Web Technologies
-- 🌍 From **Pakistan**
+<a href="https://github.com/NomanShariq">
+  <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github" />
+</a>
+<a href="https://linkedin.com/in/noman-shariq-15b490220">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://instagram.com/nomanshariq._">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-### 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/noman-shariq-15b490220">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/nomanshariq._">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://fb.com/syednoman.shariq">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://github.com/NomanShariq">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-</p>
+</div>
 
 ---
 
-### 🛠️ Languages and Tools
+## ABOUT
 
-<p align="left">
-  <a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter" width="45" alt="Flutter"/></a>
-  <a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart" width="45" alt="Dart"/></a>
-  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/></a>
-  <a href="https://reactnative.dev"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React Native"/></a>
-  <a href="https://www.djangoproject.com"><img src="https://skillicons.dev/icons?i=django" width="45" alt="Django"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/></a>
-  <a href="https://getbootstrap.com"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap"/></a>
-  <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/></a>
-  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/></a>
-  <a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma" width="45" alt="Figma"/></a>
-  <a href="https://www.javascript.com"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/></a>
-</p>
+I'm a developer from Pakistan focused on Flutter application development, frontend engineering, and building practical digital products.
+
+I enjoy exploring new technologies, developing user-focused interfaces, and turning ideas into functional applications.
+
+**Current focus**
+- Building a YouTube Replica Web-App.
+- Exploring React Native.
+- Improving my mobile and frontend development skills.
 
 ---
 
-### 📊 GitHub Statistics
+## TECHNICAL SKILLS
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NomanShariq&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NomanShariq&layout=compact&langs_count=8&theme=algolia&hide_border=true" alt="Most Used Languages"/>
-</p>
+**Mobile Development**
 
-### 🔥 Contribution Streak
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NomanShariq&theme=algolia&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+**Programming & Web Development**
 
-### 🏆 GitHub Trophies
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=NomanShariq&theme=algolia&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-</p>
+**Tools & Design**
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NomanShariq&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-  <br/>
-  <b>Let's build something amazing together.</b>
-</p>
+## FEATURED PROJECTS
+
+A selection of projects from my development work.
+
+| Project | Description | Repository |
+|---|---|---|
+| **Car Rental App** | Vehicle browsing interface with featured cars and editable user profile. | [View Code](https://github.com/NomanShariq/CarRentalApp) |
+| **Study Portal** | Python-based collaborative learning platform with messaging and study rooms. | [View Code](https://github.com/NomanShariq/Study-portal) |
+| **Clothes App** | Fashion-store-inspired mobile application interface. | [View Code](https://github.com/NomanShariq/Clothes_app) |
+| **Weather Web App** | Python-based application for retrieving weather information by country. | [View Code](https://github.com/NomanShariq/Weather-Web-App) |
+
+[Explore all repositories →](https://github.com/NomanShariq?tab=repositories)
+
+---
+
+## GITHUB ANALYTICS
+
+<div align="center">
+
+<a href="https://github.com/NomanShariq">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=NomanShariq&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark" alt="GitHub statistics" />
+</a>
+
+<a href="https://github.com/NomanShariq">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NomanShariq&layout=compact&langs_count=6&hide_border=true&theme=github_dark" alt="Most used languages" />
+</a>
+
+</div>
+
+---
+
+## RECENT DEVELOPMENT ACTIVITY
+
+<div align="center">
+
+<img src="https://grag.rodriaum.com/graph?username=NomanShariq&theme=github-dark&type=default&area=true&grid=false&show_point=false&hide_y_axis=true&hide_border=true&days=31" width="100%" alt="GitHub contribution activity for the last 31 days" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile.**
+
+Building, learning, and improving with every project.
+
+[GitHub](https://github.com/NomanShariq) · [LinkedIn](https://linkedin.com/in/noman-shariq-15b490220)
+
+</div>
